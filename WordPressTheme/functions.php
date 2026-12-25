@@ -562,7 +562,7 @@ function my_remove_post_editor_support() {
     $post_id = isset($_GET['post']) ? intval($_GET['post']) : 0;
 
     // IDに基づいてページのスラッグを取得し、特定のページならエディタ削除をしない
-    $exclude_slugs = array('price', 'faq', 'privacy-policy', 'terms-of-service');
+    $exclude_slugs = [ 'price', 'faq', 'privacy-policy', 'terms-of-service' ];
     // get_post_field()：指定した投稿IDに関連する特定のフィールド（ここではpost_name、すなわちスラッグ）を取得するための関数
     $post_slug = get_post_field( 'post_name', $post_id );
 
